@@ -1,30 +1,40 @@
-# Arduino Reaction Timer Game
+# Arduino Reaction Timer
 
-An interactive Arduino game with LEDs, buzzer, and pushbutton measuring reaction time.  
-Includes countdown animation, LED feedback for reaction speed, and false start detection.
+An Arduino-based reaction-time game built with an Arduino Uno. The project uses LEDs, a pushbutton and a piezo buzzer to create a simple reaction challenge and provide feedback on the player's response.
 
-## How It Works
-- Countdown LED animation
-- Random LED lights + buzzer
-- Button press measures reaction time
-- Fastest reaction tracked
-- LED feedback shows slow, average, or fast reaction
+## How it works
 
-## Components
+- LEDs provide a countdown sequence.
+- The player waits for the reaction cue.
+- Pressing the pushbutton records the reaction time.
+- The program tracks the fastest recorded reaction.
+- LED feedback indicates the result.
+- The program includes false-start detection.
+
+## Hardware
+
 - Arduino Uno R3
-- 3 LEDs + resistors
-- Pushbutton switch
+- 3 LEDs and current-limiting resistors
+- Pushbutton
 - Piezo buzzer
-- Breadboard + jumper wires
+- Breadboard and jumper wires
 
-## Images
-![Full Setup](images/1_Full_Setup.jpg)
-![Wiring Closeup](images/2_Wiring_Closeup.jpg)
-![LED Action](images/3_LED_Action.jpg)
-![Serial Monitor](images/4_Serial_Monitor.jpg)
+## Project files
 
-## Code
-See `reaction_timer.ino` for Arduino code.
+- [Arduino sketch](Reactiontime.ino)
+- [Wiring close-up](Wiring_closeup.jpeg)
+- [Reaction-time photo](Reaction%20time%20pic2.PNG)
+- [Code screenshot](Code_screenshot.PNG)
+- [Serial Monitor screenshot](Serial_monitor.jpeg)
+- [Project video](Video.mp4)
 
-## Video
-[Watch video](video/6_Video.mp4)
+## What I learned
+
+This project gave me practical experience connecting electronic components to an Arduino and writing code that responds to physical inputs. It also introduced me to measuring and displaying a result through serial output.
+
+## Possible improvements
+
+- Add more difficulty levels.
+- Improve the display of reaction-time results.
+- Add a longer-term record of previous attempts.
+
